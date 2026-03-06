@@ -31,4 +31,4 @@ Wearable technology prototypes
 
 ## Step 5: License Information
 
-For licensing details, please see the [LICENSE](LICENSE) file included in this repository.
+For licensing details, please see the [LICENSE](./LICENSE) file included in this repository.
