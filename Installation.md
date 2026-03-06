@@ -15,8 +15,6 @@ README.md, HOME.md, DESCRIPTION.md, USAGE.md, CONTRIBUTING.md, CREDITS.md
 
 /assets folder for banner images and visuals
 
-LICENSE file
-
 ## Step 3: Open the project
 
 Open in your preferred code editor (e.g., Visual Studio Code) to browse, edit, and explore files.
@@ -30,3 +28,7 @@ Future versions may include:
 Interactive AI textile patterns
 
 Wearable technology prototypes
+
+## Step 5: License Information
+
+For licensing information, see the [LICENSE](LICENSE) file.
