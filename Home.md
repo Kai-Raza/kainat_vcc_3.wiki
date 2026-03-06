@@ -1,5 +1,5 @@
 
-<img width="1507" height="850" alt="Velvet_Vector" src="https://github.com/user-attachments/assets/3650418d-ea94-4033-b96c-4154331f1565" />
+![Home_Banner](https://github.com/user-attachments/assets/7d444402-c6f3-4b09-aa4e-f2070cb01c7a)
 
 # Velvet & Vector
 
