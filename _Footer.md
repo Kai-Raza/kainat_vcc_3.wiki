@@ -1,0 +1,1 @@
+&copy; 2026 Velvet & Vector. Any bugs are considered avant-garde features.
