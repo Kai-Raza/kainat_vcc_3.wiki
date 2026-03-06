@@ -26,7 +26,3 @@ Future versions may include:
 Interactive AI textile patterns
 
 Wearable technology prototypes
-
-## Step 5: Licensing
-
-[MIT License](LICENSE)
